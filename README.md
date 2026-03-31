@@ -86,7 +86,6 @@ docker exec -ti pytorch_notebook python main.py
 | `--arenaCompare` | int | 40 | Number of arena games for model comparison |
 | `--updateThreshold` | float | 0.55 | Win rate required to accept new model |
 | `--maxlenOfQueue` | int | 200000 | Max training examples retained in history |
-| `--numItersForTrainExamplesHistory` | int | 10 | Number of past iterations to keep in training buffer |
 | `--supervised` | flag | false | Enable supervised learning mode |
 | `--checkpoint` | str | `./checkpoints/` | Checkpoint output directory |
 | `--checkpoint_folder` / `--checkpoint_filename` | str | — | Resume from a specific checkpoint |
@@ -121,7 +120,7 @@ Use `pit_rl_supervised.py` to compare RL-trained models against supervised-learn
 
 | Game | Board | Actions | Framework | Notes |
 |------|-------|---------|-----------|-------|
-| Othello | n×n (default 6) | n²+1 | PyTorch, Keras | Canonical example, GTP support |
+| Othello | n×n (default 8) | n²+1 | PyTorch, Keras | Canonical example, GTP support |
 | TicTacToe | 3×3 | 10 | Keras | Simplest example |
 | TicTacToe 3D | n×n×n | n³+1 | Keras | 3D cube variant |
 | Connect4 | 6×7 | 7 | Keras | Configurable dimensions |
